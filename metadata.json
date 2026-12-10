@@ -1,0 +1,6 @@
+{
+  "name": "Adaptive Mastery AI",
+  "description": "Adaptive learning platform with JWT RBAC, active-recall flashcards, SM-2 spaced repetition, and adaptive practical exercises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
