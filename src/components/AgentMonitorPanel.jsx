@@ -304,46 +304,7 @@ export default function AgentMonitorPanel({
       </>
       )}
 
-      {/* Live Agent Monitor */}
-      <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-            <h3 className="text-sm font-bold text-slate-900">Live Agent Monitor</h3>
-          </div>
-          <span className="text-[11px] text-slate-400">3s live feed</span>
-        </div>
-
-        <div className="mt-3 max-h-[420px] space-y-2 overflow-y-auto pr-1">
-          {logs.length === 0 ? (
-            <p className="py-6 text-center text-xs text-slate-500">
-              No agent activity logged yet.
-            </p>
-          ) : (
-            logs.map((log) => (
-              <div
-                key={log.id}
-                className="rounded-lg border border-slate-100 bg-slate-50 p-2.5 text-xs"
-              >
-                <div className="flex flex-wrap items-center justify-between gap-1.5">
-                  <span className="font-semibold text-slate-900">{log.agent_name}</span>
-                  <div className="flex items-center gap-1.5">
-                    <ProviderBadge provider={log.provider} />
-                    <StatusChip status={log.status} />
-                  </div>
-                </div>
-                {log.message && (
-                  <p className="mt-1 text-[11px] text-slate-600 break-words">{log.message}</p>
-                )}
-                <div className="mt-1 flex items-center justify-between text-[10px] text-slate-400">
-                  <span>{log.latency_ms ?? 0} ms</span>
-                  <span>{log.created_at}</span>
-                </div>
-              </div>
-            ))
-          )}
-        </div>
-      </div>
+      
     </div>
   )
 }
